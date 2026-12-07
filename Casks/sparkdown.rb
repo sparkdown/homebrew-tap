@@ -1,6 +1,6 @@
 cask "sparkdown" do
-  version "0.4.7"
-  sha256 "ea3707cab07bc743a3b0374ff3a24b3dc48c0f36986ef6b69bf29347d619c7e0"
+  version "0.4.8"
+  sha256 "7072d7bd2188324d5efee4426f42dd8092902a0b0e6426efe14f6c826172c3da"
 
   url "https://github.com/sparkdown/sparkdown/releases/download/v#{version}/SparkDown_#{version}_aarch64.dmg"
   name "SparkDown"
